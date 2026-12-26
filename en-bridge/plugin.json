@@ -1,0 +1,17 @@
+{
+  "name": "en-bridge",
+  "displayName": "EN-Bridge",
+  "version": "0.1.0",
+  "description": "Antigravity-optimized Chinese-to-English execution bridge: refines Chinese instructions into structured English prompts for an isolated English-only subagent and translates results back into Simplified Chinese, tailored for software engineering and academic research.",
+  "author": {
+    "name": "wsdabaichui",
+    "url": "https://github.com/wsdabaichui"
+  },
+  "homepage": "https://github.com/wsdabaichui/ws-treasure/tree/main/en-bridge",
+  "repository": "https://github.com/wsdabaichui/ws-treasure",
+  "suggestedPrompts": [
+    "开英文模式，帮我排查当前项目的核心 Bug 并给出最小化修复方案",
+    "用 en-bridge 模式审阅这篇英文论文的 Method 与实验设计，指出潜在漏洞并给出修改建议",
+    "用 en-bridge（先给我看英文指令确认）：帮我重构这个模块的并发逻辑"
+  ]
+}
